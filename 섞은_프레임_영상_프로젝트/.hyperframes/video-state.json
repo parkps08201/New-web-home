@@ -1,0 +1,299 @@
+{
+  "version": 1,
+  "historyId": "78c9b95f-03be-4acf-9655-c76fed7082db",
+  "currentRevision": "b509acc1-4cf1-4e5b-aa70-ba6398ff7b5d",
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "7aceedd0bf70429a92b51b3574c17287dd1fad5cf5f820bf4bf2807ba6f44fd8",
+      "content": "/Users/bagjingi/.cache/hyperframes/history/78c9b95f-03be-4acf-9655-c76fed7082db/blobs/7a/7aceedd0bf70429a92b51b3574c17287dd1fad5cf5f820bf4bf2807ba6f44fd8"
+    },
+    "CLAUDE.md": {
+      "hash": "90a2f8510f7b1bd050abdcb843fd702e4618d17ee3209b92e0406c9c5330b1bc",
+      "content": "/Users/bagjingi/.cache/hyperframes/history/78c9b95f-03be-4acf-9655-c76fed7082db/blobs/90/90a2f8510f7b1bd050abdcb843fd702e4618d17ee3209b92e0406c9c5330b1bc"
+    },
+    "assets/frame-01.png": {
+      "hash": "1e75b1e62a3534459dbc6b7a25df181f3868a3ee66435fcae520ea6e00928ac0",
+      "content": "/Users/bagjingi/.cache/hyperframes/history/78c9b95f-03be-4acf-9655-c76fed7082db/blobs/1e/1e75b1e62a3534459dbc6b7a25df181f3868a3ee66435fcae520ea6e00928ac0"
+    },
+    "assets/frame-02.png": {
+      "hash": "417f763250633d130ebb6197345190775e265dcbf464c3eb05cf33bbf9a6b766",
+      "content": "/Users/bagjingi/.cache/hyperframes/history/78c9b95f-03be-4acf-9655-c76fed7082db/blobs/41/417f763250633d130ebb6197345190775e265dcbf464c3eb05cf33bbf9a6b766"
+    },
+    "assets/frame-03.png": {
+      "hash": "42e6abb965113c1b4c858c054144a82dfb6808048d7f8b41e87ca5e44ec62d06",
+      "content": "/Users/bagjingi/.cache/hyperframes/history/78c9b95f-03be-4acf-9655-c76fed7082db/blobs/42/42e6abb965113c1b4c858c054144a82dfb6808048d7f8b41e87ca5e44ec62d06"
+    },
+    "assets/frame-04.png": {
+      "hash": "983fc5253b5a1f41765b1adb54c57668065a811ea5a77c2a4e08f22a4ed07952",
+      "content": "/Users/bagjingi/.cache/hyperframes/history/78c9b95f-03be-4acf-9655-c76fed7082db/blobs/98/983fc5253b5a1f41765b1adb54c57668065a811ea5a77c2a4e08f22a4ed07952"
+    },
+    "assets/frame-05.png": {
+      "hash": "a39cd12807accd3b7f80e45392952deca98444468003bb046e881e37d5fb7dbc",
+      "content": "/Users/bagjingi/.cache/hyperframes/history/78c9b95f-03be-4acf-9655-c76fed7082db/blobs/a3/a39cd12807accd3b7f80e45392952deca98444468003bb046e881e37d5fb7dbc"
+    },
+    "assets/frame-06.png": {
+      "hash": "10aeebf1025dcb2ac3fc81b05233c7fa71feee74dd9dc4616cb851cc70568ea1",
+      "content": "/Users/bagjingi/.cache/hyperframes/history/78c9b95f-03be-4acf-9655-c76fed7082db/blobs/10/10aeebf1025dcb2ac3fc81b05233c7fa71feee74dd9dc4616cb851cc70568ea1"
+    },
+    "assets/frame-07.png": {
+      "hash": "50a00e069f877daa11ef60732c642c2dd2cf2f76ad6e1d3dcc003f3eda41ac3c",
+      "content": "/Users/bagjingi/.cache/hyperframes/history/78c9b95f-03be-4acf-9655-c76fed7082db/blobs/50/50a00e069f877daa11ef60732c642c2dd2cf2f76ad6e1d3dcc003f3eda41ac3c"
+    },
+    "assets/frame-08.png": {
+      "hash": "e127810580c78dd16496c887e8a4065a52451431b9421ad9865cc2a6a473e8b9",
+      "content": "/Users/bagjingi/.cache/hyperframes/history/78c9b95f-03be-4acf-9655-c76fed7082db/blobs/e1/e127810580c78dd16496c887e8a4065a52451431b9421ad9865cc2a6a473e8b9"
+    },
+    "assets/frame-09.png": {
+      "hash": "42bdf69ccdd882628d4bc4068b6dabcab6070a50ab1116eae7d8c59854023b93",
+      "content": "/Users/bagjingi/.cache/hyperframes/history/78c9b95f-03be-4acf-9655-c76fed7082db/blobs/42/42bdf69ccdd882628d4bc4068b6dabcab6070a50ab1116eae7d8c59854023b93"
+    },
+    "hyperframes.json": {
+      "hash": "35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7",
+      "content": "/Users/bagjingi/.cache/hyperframes/history/78c9b95f-03be-4acf-9655-c76fed7082db/blobs/35/35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7"
+    },
+    "index.html": {
+      "hash": "eb40e984d0869b67665b795bbd215a74f3693e8a51c74d347f45beab0422610a",
+      "content": "/Users/bagjingi/.cache/hyperframes/history/78c9b95f-03be-4acf-9655-c76fed7082db/blobs/eb/eb40e984d0869b67665b795bbd215a74f3693e8a51c74d347f45beab0422610a"
+    },
+    "meta.json": {
+      "hash": "e5f07354a21a7843fa3aea06887c12bc633a762602c5a772504bdbd002954951",
+      "content": "/Users/bagjingi/.cache/hyperframes/history/78c9b95f-03be-4acf-9655-c76fed7082db/blobs/e5/e5f07354a21a7843fa3aea06887c12bc633a762602c5a772504bdbd002954951"
+    },
+    "package.json": {
+      "hash": "a797477c70e774f90ba10bc36eddd5e962365c15e736a8589c035025abe46d2f",
+      "content": "/Users/bagjingi/.cache/hyperframes/history/78c9b95f-03be-4acf-9655-c76fed7082db/blobs/a7/a797477c70e774f90ba10bc36eddd5e962365c15e736a8589c035025abe46d2f"
+    },
+    "assets/logo.png": {
+      "hash": "9e214c12a6ede4c8bce7fcec624aa8b9216a060a76280bafab8948c17fadc000",
+      "content": "/Users/bagjingi/.cache/hyperframes/history/78c9b95f-03be-4acf-9655-c76fed7082db/blobs/9e/9e214c12a6ede4c8bce7fcec624aa8b9216a060a76280bafab8948c17fadc000"
+    }
+  },
+  "revisions": {
+    "743477b7-5083-4ae8-87ce-35c0ea48054c": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797491113673,
+      "endedAt": 1797491113673,
+      "files": {
+        "index.html": {
+          "before": "/Users/bagjingi/.cache/hyperframes/history/78c9b95f-03be-4acf-9655-c76fed7082db/blobs/40/4031d90856242333f338e78f400b2c75b237b931f7df52f41a0eb89e1c14f206",
+          "after": "/Users/bagjingi/.cache/hyperframes/history/78c9b95f-03be-4acf-9655-c76fed7082db/blobs/3b/3bffa220d0d7275ffd053b88350a8516c2d71a17393a51b09a17fd1959634c13"
+        }
+      }
+    },
+    "941e1809-cb35-4b44-a972-25dc790ee105": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797491503237,
+      "endedAt": 1797491503241,
+      "files": {
+        "assets/logo.png": {
+          "before": null,
+          "after": "/Users/bagjingi/.cache/hyperframes/history/78c9b95f-03be-4acf-9655-c76fed7082db/blobs/9e/9e214c12a6ede4c8bce7fcec624aa8b9216a060a76280bafab8948c17fadc000"
+        },
+        "index.html": {
+          "before": "/Users/bagjingi/.cache/hyperframes/history/78c9b95f-03be-4acf-9655-c76fed7082db/blobs/3b/3bffa220d0d7275ffd053b88350a8516c2d71a17393a51b09a17fd1959634c13",
+          "after": "/Users/bagjingi/.cache/hyperframes/history/78c9b95f-03be-4acf-9655-c76fed7082db/blobs/61/61ecd0201e23fe355c62b156b08bfa64a8195da91953f44ff72644da10b6e012"
+        }
+      }
+    },
+    "b509acc1-4cf1-4e5b-aa70-ba6398ff7b5d": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797491609243,
+      "endedAt": 1797491609244,
+      "files": {
+        "index.html": {
+          "before": "/Users/bagjingi/.cache/hyperframes/history/78c9b95f-03be-4acf-9655-c76fed7082db/blobs/61/61ecd0201e23fe355c62b156b08bfa64a8195da91953f44ff72644da10b6e012",
+          "after": "/Users/bagjingi/.cache/hyperframes/history/78c9b95f-03be-4acf-9655-c76fed7082db/blobs/eb/eb40e984d0869b67665b795bbd215a74f3693e8a51c74d347f45beab0422610a"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": "b509acc1-4cf1-4e5b-aa70-ba6398ff7b5d",
+      "id": "b6f71140-5f9e-4763-8ec0-c6cbad837599"
+    },
+    "revisions": {
+      "743477b7-5083-4ae8-87ce-35c0ea48054c": [
+        {
+          "id": "f8f7d810-37ef-4fda-8a42-1eff46391789",
+          "scope": "project",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797491120027,
+          "contentHash": "0755ca3b372505699acaf816c3e8c7641390493d071343a3727415142765563b",
+          "revision": "743477b7-5083-4ae8-87ce-35c0ea48054c",
+          "inputFingerprint": "27da123b89ef73a7578adbd6150cf37444341d7b294d29e1f867b7b958763e10",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "59bbe397-a9af-4416-9b37-9c53f440b872"
+        }
+      ],
+      "941e1809-cb35-4b44-a972-25dc790ee105": [
+        {
+          "id": "d899f826-7634-4563-82c8-bca94f01ac47",
+          "scope": "project",
+          "report": "/Users/bagjingi/Desktop/최종 홈페이지 수정/섞은_프레임_영상_프로젝트/.hyperframes/artifacts/checks/d899f826-7634-4563-82c8-bca94f01ac47.json",
+          "metadata": {
+            "ok": false,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797491511467,
+          "contentHash": "0e894fe24aa552f244d3712f508de3da39f85eca0814631c5c71ce29c449f935",
+          "revision": "941e1809-cb35-4b44-a972-25dc790ee105",
+          "inputFingerprint": "2352dd1204ad37ae4729d44ecffabd51f77d67196c7ced0b52fd417046532330",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "b509acc1-4cf1-4e5b-aa70-ba6398ff7b5d": [
+        {
+          "id": "b6f71140-5f9e-4763-8ec0-c6cbad837599",
+          "scope": "project",
+          "report": "/Users/bagjingi/Desktop/최종 홈페이지 수정/섞은_프레임_영상_프로젝트/.hyperframes/artifacts/checks/b6f71140-5f9e-4763-8ec0-c6cbad837599.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797491615392,
+          "contentHash": "e73726c4f80e3d41ea526c32c18df38d46bf06bb1055def6d6cede26bde33e87",
+          "revision": "b509acc1-4cf1-4e5b-aa70-ba6398ff7b5d",
+          "inputFingerprint": "2f41af3485d2e7331aad0e0e3388eb1066344de8dd8399a2164dd7f8ce407300",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "id": "63ce29f5-83c1-421a-b4a0-e0fc220c51be",
+        "scope": "project",
+        "report": "/Users/bagjingi/Desktop/최종 홈페이지 수정/섞은_프레임_영상_프로젝트/.hyperframes/artifacts/checks/63ce29f5-83c1-421a-b4a0-e0fc220c51be.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1797491004575,
+        "contentHash": "af04d5aeb344f3a94f9b80ec8d62f04ff24415a03025086adbb80d4ec135e3e6",
+        "revision": null,
+        "inputFingerprint": "a55911bc46cfa9bbaa0ad0f5db82e70a5213a3d2267d45c8af7bdabac7de633c",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "59bbe397-a9af-4416-9b37-9c53f440b872",
+      "completedAt": 1797491716985,
+      "output": "/private/tmp/claude-501/s/889652667853/scratchpad/out4.mp4",
+      "status": "completed",
+      "revision": "b509acc1-4cf1-4e5b-aa70-ba6398ff7b5d"
+    },
+    "retainedRevisions": [
+      "b509acc1-4cf1-4e5b-aa70-ba6398ff7b5d",
+      "941e1809-cb35-4b44-a972-25dc790ee105"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

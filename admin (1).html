@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=5c95baff-f584-4d40-bb0f-559442beae64
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why deleted?</title>
+<meta name="description" content="관리자 페이지">
+<link rel="icon" type="image/svg+xml" href="images/icon.svg">
+<link rel="stylesheet" href="styles.css">
+<style>
+.adm { max-width: 1040px; margin: 0 auto; padding: 24px 24px 64px; }
+.adm h1 { font-size: clamp(2rem, 5vw, 3.2rem); margin: 0 0 8px; }
+.adm h2 { font-size: 1.5rem; margin: 40px 0 12px; }
+.adm .tag { display: inline-block; background: var(--lime); color: var(--bg); font-weight: 850; font-size: .8rem; padding: 2px 10px; border-radius: 999px; }
+.adm .box { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; margin: 12px 0; }
+.adm table { width: 100%; border-collapse: collapse; background: var(--panel); border-radius: 12px; overflow: hidden; }
+.adm th, .adm td { padding: 10px 14px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: middle; }
+.adm th { color: var(--muted); }
+.adm input:not([type=checkbox]) { width: 100%; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--text); font: inherit; }
+.adm input[type=checkbox] { width: 18px; height: 18px; accent-color: var(--lime); }
+.adm ul.check { list-style: none; padding: 0; display: grid; gap: 8px; }
+.adm ul.check li { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; }
+.adm ul.check label { display: flex; gap: 10px; align-items: center; cursor: pointer; }
+.adm .reset { font: inherit; font-weight: 800; padding: 10px 18px; border-radius: 10px; cursor: pointer; border: 2px solid var(--lime); background: transparent; color: var(--lime); }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="images/logo.png" width="720" height="159" alt="Why deleted?"></a>
+    <nav class="menu" aria-label="주 메뉴">
+      <a class="nav-btn" href="news.html">공지사항</a>
+      <a class="nav-btn" href="check.html">진단 및 서비스</a>
+      <a class="nav-btn" href="solve.html">가이드</a>
+      <a class="nav-btn" id="adminLink" href="admin.html" aria-current="page" hidden>관리자</a>
+      <button class="nav-btn" type="button" id="openLogin" aria-haspopup="dialog">로그인</button>
+      <button class="nav-btn signup" id="openSignup" type="button" aria-haspopup="dialog">회원가입</button>
+    </nav>
+  </div>
+</header>
+  <main class="adm">
+    <p id="gateMsg">로그인이 필요합니다. 위 메뉴에서 "로그인"을 눌러 주세요.</p>
+    <div id="panel" hidden>
+      <span class="tag">관리자 모드</span>
+      <h1>관리자 모드</h1>
+      <div class="box">입력한 내용은 <b>이 브라우저에만</b> 저장되며 서버로 전송되지 않아요.</div>
+      <h2>단계별 진행</h2>
+      <table>
+        <tr><th style="width:3.5rem">완료</th><th>단계</th><th>완료 기준</th><th style="width:11rem">시기</th></tr>
+        <tr><td><input type="checkbox" data-k="s1"></td><td>1. 복구</td><td>404 없음</td><td><input data-k="s1t" placeholder="결정 필요"></td></tr>
+        <tr><td><input type="checkbox" data-k="s2"></td><td>2. 정보 서비스</td><td>모든 메뉴에 내용 있음</td><td><input data-k="s2t" placeholder="결정 필요"></td></tr>
+        <tr><td><input type="checkbox" data-k="s3"></td><td>3. 회원</td><td>가입부터 탈퇴까지 동작</td><td><input data-k="s3t" placeholder="결정 필요"></td></tr>
+        <tr><td><input type="checkbox" data-k="s4"></td><td>4. 결제</td><td>법적 검토 완료 후 오픈</td><td><input data-k="s4t" placeholder="결정 필요"></td></tr>
+      </table>
+      <h2>결정이 필요한 것</h2>
+      <table><tr><th style="width:16rem">항목</th><th>결정 내용</th></tr>
+<tr><td>주 대상 사용자</td><td><input data-k="d1" placeholder="결정 필요"></td></tr>
+<tr><td>중심 서비스(정보 안내 / 크레딧 판매)</td><td><input data-k="d2" placeholder="결정 필요"></td></tr>
+<tr><td>크레딧 단가·충전 단위</td><td><input data-k="d3" placeholder="결정 필요"></td></tr>
+<tr><td>유효기간</td><td><input data-k="d4" placeholder="결정 필요"></td></tr>
+<tr><td>환불 기준</td><td><input data-k="d5" placeholder="결정 필요"></td></tr>
+<tr><td>수수료율</td><td><input data-k="d6" placeholder="결정 필요"></td></tr>
+<tr><td>원저작자·영상 권리자 정산 방식</td><td><input data-k="d7" placeholder="결정 필요"></td></tr>
+<tr><td>운영 주체(개인 / 사업자)</td><td><input data-k="d8" placeholder="결정 필요"></td></tr>
+<tr><td>오픈 목표 시점</td><td><input data-k="d9" placeholder="결정 필요"></td></tr>
+      </table>
+      <h2>결제 오픈 전 확인</h2>
+      <ul class="check">
+        <li><label><input type="checkbox" data-k="r1"> 선불 크레딧 판매에 적용되는 등록·신고 의무</label></li>
+        <li><label><input type="checkbox" data-k="r2"> 통신판매업 신고와 사업자 정보 표시</label></li>
+        <li><label><input type="checkbox" data-k="r3"> 커버곡 이용 허락의 범위와 권리자</label></li>
+        <li><label><input type="checkbox" data-k="r4"> 영상 원본의 권리와 굿즈 제작 허락</label></li>
+        <li><label><input type="checkbox" data-k="r5"> 개인정보 수집 항목, 보관 기간, 처리방침</label></li>
+        <li><label><input type="checkbox" data-k="r6"> 미성년자 결제 처리</label></li>
+        <li><label><input type="checkbox" data-k="r7"> 수익을 보장하는 것처럼 읽히는 문구 점검</label></li>
+      </ul>
+      <h2>성과 지표 목표</h2>
+      <table><tr><th style="width:16rem">지표</th><th>목표 수치</th></tr>
+<tr><td>카테고리 페이지 방문 수</td><td><input data-k="k1" placeholder="결정 필요"></td></tr>
+<tr><td>회원가입 완료율</td><td><input data-k="k2" placeholder="결정 필요"></td></tr>
+<tr><td>크레딧 구매 전환율 (4단계부터)</td><td><input data-k="k3" placeholder="결정 필요"></td></tr>
+<tr><td>환불 요청 비율 (4단계부터)</td><td><input data-k="k4" placeholder="결정 필요"></td></tr>
+      </table>
+      <p style="margin-top:24px"><button class="reset" type="button" id="resetBtn">입력 내용 모두 지우기</button></p>
+    </div>
+  </main>
+<footer>Why deleted? 관리자 페이지</footer>
+<script src="auth.js"></script>
+  <script>
+    (function () {
+      var KEY = 'drive-site-user';
+      var isAdmin = sessionStorage.getItem(KEY) === 'admin';
+      if (!isAdmin) { return; }
+      document.getElementById('panel').hidden = false;
+      document.getElementById('gateMsg').hidden = true;
+      document.title = '관리자 모드 | Why deleted';
+      var STORE = 'drive-site-admin', data = {};
+      try { data = JSON.parse(localStorage.getItem(STORE)) || {}; } catch (e) {}
+      document.querySelectorAll('#panel [data-k]').forEach(function (el) {
+        var v = data[el.dataset.k];
+        if (el.type === 'checkbox') el.checked = !!v; else if (v) el.value = v;
+        el.addEventListener('input', function () {
+          data[el.dataset.k] = el.type === 'checkbox' ? el.checked : el.value;
+          localStorage.setItem(STORE, JSON.stringify(data));
+        });
+      });
+      document.getElementById('resetBtn').addEventListener('click', function () {
+        if (!confirm('입력한 내용을 모두 지울까요?')) return;
+        localStorage.removeItem(STORE); location.reload();
+      });
+    })();
+  </script>
+</body>
+</html>

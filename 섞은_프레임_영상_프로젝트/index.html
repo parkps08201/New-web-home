@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>Why deleted? 서비스 소개</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1920px; height: 1080px; overflow: hidden; background: #0b0a08; }
+      #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #0b0a08; }
+      .scene, .layer { position: absolute; inset: 0; overflow: hidden; }
+      .cam { transform-origin: 0 0; }
+      .full { display: block; width: 1920px; height: 1080px; }
+      .soft { --p: 0%; -webkit-mask-image: linear-gradient(to right, #000 calc(var(--p) - 22%), transparent var(--p)); mask-image: linear-gradient(to right, #000 calc(var(--p) - 22%), transparent var(--p)); }
+      #glow { position: absolute; left: 160px; top: 140px; width: 1600px; height: 800px; background: radial-gradient(ellipse 780px 390px at 50% 50%, rgba(232, 190, 80, 0.2), rgba(232, 190, 80, 0)); }
+      #logo { position: absolute; left: 460px; top: 430px; width: 1000px; transform-origin: 0 0; }
+      #logo img { display: block; width: 100%; }
+      #shine { position: absolute; inset: 0; overflow: hidden; -webkit-mask: url("assets/logo.png") 0 0 / 100% 100% no-repeat; mask: url("assets/logo.png") 0 0 / 100% 100% no-repeat; }
+      #beam { position: absolute; top: 0; left: 0; width: 220px; height: 100%; background: linear-gradient(100deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.75), rgba(255, 255, 255, 0)); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="70.5" data-width="1920" data-height="1080">
+      <div id="scene1" class="clip scene" style="z-index: 1" data-start="2.1" data-duration="7.9" data-track-index="0" data-track-kind="graphics" data-label="1. 표지">
+        <div id="wrap1" class="layer"><div id="cam1" class="layer cam"><img id="img1" class="full" src="assets/frame-01.png" alt="표지" /></div></div>
+      </div>
+      <div id="scene2" class="clip scene" style="z-index: 2" data-start="9.1" data-duration="9.0" data-track-index="1" data-track-kind="graphics" data-label="2. 역할 분담">
+        <div id="wrap2" class="layer"><div id="cam2" class="layer cam"><img id="img2" class="full" src="assets/frame-02.png" alt="역할 분담" /></div></div>
+      </div>
+      <div id="scene3" class="clip scene" style="z-index: 3" data-start="17.2" data-duration="9.3" data-track-index="0" data-track-kind="graphics" data-label="3. 시스템 구성도">
+        <div id="wrap3" class="layer"><div id="cam3" class="layer cam"><img id="img3" class="full" src="assets/frame-03.png" alt="시스템 구성도" /></div></div>
+      </div>
+      <div id="scene4" class="clip scene" style="z-index: 4" data-start="24.9" data-duration="7.3" data-track-index="1" data-track-kind="graphics" data-label="4. 전체 시스템">
+        <div id="wrap4" class="layer soft"><div id="cam4" class="layer cam"><img id="img4" class="full" src="assets/frame-04.png" alt="전체 시스템" /></div></div>
+      </div>
+      <div id="scene5" class="clip scene" style="z-index: 5" data-start="31.3" data-duration="9.3" data-track-index="0" data-track-kind="graphics" data-label="5. 구현 및 배포">
+        <div id="wrap5" class="layer"><div id="cam5" class="layer cam"><img id="img5" class="full" src="assets/frame-05.png" alt="구현 및 배포" /></div></div>
+      </div>
+      <div id="scene6" class="clip scene" style="z-index: 6" data-start="39.0" data-duration="7.5" data-track-index="1" data-track-kind="graphics" data-label="6. 에이전트 동작">
+        <div id="wrap6" class="layer soft"><div id="cam6" class="layer cam"><img id="img6" class="full" src="assets/frame-06.png" alt="에이전트 동작" /></div></div>
+      </div>
+      <div id="scene7" class="clip scene" style="z-index: 7" data-start="45.6" data-duration="9.7" data-track-index="0" data-track-kind="graphics" data-label="7. 에이전트 설계">
+        <div id="wrap7" class="layer"><div id="cam7" class="layer cam"><img id="img7" class="full" src="assets/frame-07.png" alt="에이전트 설계" /></div></div>
+      </div>
+      <div id="scene8" class="clip scene" style="z-index: 8" data-start="53.7" data-duration="7.3" data-track-index="1" data-track-kind="graphics" data-label="8. 화면별 연결도">
+        <div id="wrap8" class="layer soft"><div id="cam8" class="layer cam"><img id="img8" class="full" src="assets/frame-08.png" alt="화면별 연결도" /></div></div>
+      </div>
+      <div id="scene9" class="clip scene" style="z-index: 9" data-start="60.1" data-duration="10.4" data-track-index="0" data-track-kind="graphics" data-label="9. 로드맵">
+        <div id="wrap9" class="layer"><div id="cam9" class="layer cam"><img id="img9" class="full" src="assets/frame-09.png" alt="로드맵" /></div></div>
+      </div>
+      <div id="intro" class="clip scene" style="z-index: 20" data-start="0" data-duration="3.8" data-track-index="2" data-track-kind="graphics" data-label="0. 로고">
+        <div id="glow"></div>
+        <div id="logo"><img id="logoimg" src="assets/logo.png" alt="Why deleted?" /><div id="shine"><div id="beam"></div></div></div>
+      </div>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      // 확대 배율과 위치: 가운데 세로 문서의 윗부분 / 아랫부분
+      const Z = 1.9, X = -864, TOP = -30, BOTTOM = -932;
+      // 문서: 윗부분으로 확대한 뒤 아래로 훑는다
+      function read(i, zoomAt, panAt) {
+        tl.to("#cam" + i, { scale: Z, x: X, y: TOP, duration: 1.1, ease: "power2.inOut" }, zoomAt);
+        tl.to("#cam" + i, { y: BOTTOM, duration: 1.2, ease: "power2.inOut" }, panAt);
+      }
+      // 다음 장이 오른쪽에서 부드럽게 밀고 들어온다
+      function push(i, at) {
+        tl.fromTo("#wrap" + i, { x: 1920 }, { x: 0, duration: 0.9, ease: "power2.inOut" }, at);
+        tl.fromTo("#wrap" + (i - 1), { x: 0 }, { x: -1920, duration: 0.9, ease: "power2.inOut", immediateRender: false }, at);
+      }
+      // 구성도는 화살표 방향대로 왼쪽부터, 흐린 경계로 펼쳐진다
+      function unfold(i, at) {
+        tl.fromTo("#wrap" + i, { "--p": "0%" }, { "--p": "123%", duration: 1.55, ease: "sine.inOut" }, at);
+      }
+      // 0. 로고: 빛이 한 번 스치고, 표지 문서 속 로고 자리로 들어간다
+      tl.fromTo("#glow", { opacity: 0.35 }, { opacity: 1, duration: 1.0, ease: "power2.out" }, 0);
+      tl.fromTo("#beam", { x: -260 }, { x: 1060, duration: 1.0, ease: "power1.inOut" }, 0.5);
+      tl.to("#glow", { opacity: 0, duration: 0.8, ease: "power2.inOut" }, 2.0);
+      tl.to("#logo", { x: 194, y: -299, scale: 0.238, duration: 1.1, ease: "power3.inOut" }, 2.0);
+      tl.to("#logo", { opacity: 0, duration: 0.2, ease: "none" }, 3.5);
+      // 1. 표지
+      tl.fromTo("#wrap1", { opacity: 0 }, { opacity: 1, duration: 0.85, ease: "power2.inOut" }, 2.60);
+      read(1, 4.30, 6.65);
+      // 2. 역할 분담
+      push(2, 9.1);
+      read(2, 10.90, 14.00);
+      // 3. 시스템 구성도
+      push(3, 17.2);
+      read(3, 19.00, 21.90);
+      // 4. 전체 시스템
+      unfold(4, 24.9);
+      // 5. 구현 및 배포
+      push(5, 31.3);
+      read(5, 33.10, 36.00);
+      // 6. 에이전트 동작
+      unfold(6, 39.0);
+      // 7. 에이전트 설계
+      push(7, 45.6);
+      read(7, 47.40, 50.50);
+      // 8. 화면별 연결도
+      unfold(8, 53.7);
+      // 9. 로드맵
+      push(9, 60.1);
+      read(9, 62.30, 65.30);
+      tl.to("#cam9", { scale: 1, x: 0, y: 0, duration: 1.2, ease: "power2.inOut" }, 67.80);
+      tl.to("#wrap9", { opacity: 0, duration: 0.6, ease: "power2.inOut" }, 69.85);
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
