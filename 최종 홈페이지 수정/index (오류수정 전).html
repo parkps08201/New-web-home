@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=5c95baff-f584-4d40-bb0f-559442beae64
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why deleted? | 내 영상이 사라진 이유, 함께 확인해 봐요</title>
+<meta name="description" content="영상과 음원이 사라지거나 재생이 제한되었을 때, 원인과 다음 행동을 순서대로 확인하도록 돕는 서비스예요.">
+<link rel="icon" type="image/svg+xml" href="images/icon.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="images/logo.png" width="720" height="159" alt="Why deleted?"></a>
+    <nav class="menu" aria-label="주 메뉴">
+      <a class="nav-btn" href="news.html">공지사항</a>
+      <a class="nav-btn" href="check.html">진단 및 서비스</a>
+      <a class="nav-btn" href="solve.html">가이드</a>
+      <a class="nav-btn" id="adminLink" href="admin.html" hidden>관리자</a>
+      <button class="nav-btn" type="button" id="openLogin" aria-haspopup="dialog">로그인</button>
+      <button class="nav-btn signup" id="openSignup" type="button" aria-haspopup="dialog">회원가입</button>
+    </nav>
+  </div>
+</header>
+<main id="top">
+  <section class="gold-banner wrap" aria-labelledby="banner-title">
+    <video class="banner-video" id="bannerVideo" src="media/banner.mp4" poster="images/banner-poster.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1"></video>
+    <h2 id="banner-title">내 영상과 음원이<br><span>사라진 이유</span></h2>
+    <p>Why deleted?</p>
+    <a href="#categories">카테고리 둘러보기 <span aria-hidden="true">↓</span></a>
+  </section>
+
+  <section class="hero wrap" aria-labelledby="hero-title">
+    <div>
+      <h1 id="hero-title">내 영상이<br>사라진 이유,<br><span>함께 확인해 봐요.</span></h1>
+      <p class="en">Why deleted?</p>
+      <p class="intro">영상과 음원이 사라지거나 재생이 제한되었나요? 원인을 하나씩 확인해 보세요.</p>
+      <a class="start" href="check.html">이유 확인하기 <span aria-hidden="true">→</span></a>
+      <ol class="steps">
+        <li class="now"><b>STEP 01</b> 플랫폼 선택</li>
+        <li><b>STEP 02</b> 상황 확인</li>
+      </ol>
+    </div>
+    <div class="scene">
+      <img class="who" src="images/guide-front.png" width="531" height="682" alt="돋보기를 든 탐정 모습의 점검 안내자">
+      <div>
+        <h2>이런 원인을 점검해요</h2>
+        <ul class="causes">
+          <li style="--i:0"><span class="thumb" aria-hidden="true"></span>저작권 신고·자동 인식<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5 10 18 20 6.5"/></svg></li>
+          <li style="--i:1"><span class="thumb" aria-hidden="true"></span>커뮤니티 가이드 위반<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5 10 18 20 6.5"/></svg></li>
+          <li style="--i:2"><span class="thumb" aria-hidden="true"></span>음원 이용 허락 만료·변경<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5 10 18 20 6.5"/></svg></li>
+          <li style="--i:3"><span class="thumb" aria-hidden="true"></span>계정 제재<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5 10 18 20 6.5"/></svg></li>
+          <li style="--i:4"><span class="thumb" aria-hidden="true"></span>지역·연령 제한<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5 10 18 20 6.5"/></svg></li>
+          <li style="--i:5"><span class="thumb" aria-hidden="true"></span>권리 분쟁<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5 10 18 20 6.5"/></svg></li>
+          <li style="--i:6"><span class="thumb" aria-hidden="true"></span>본인 설정·실수<svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5 10 18 20 6.5"/></svg></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="block wrap" aria-labelledby="flow-title">
+    <h2 id="flow-title">사라진 데는 이유가 있습니다</h2>
+    <p class="lead">무엇을, 어떤 순서로 확인하면 되는지 함께 짚어 드려요.</p>
+    <ol class="flow">
+      <li><b>문제 발견</b>어떤 영상에 어떤 안내가 왔는지 골라요.</li>
+      <li><b>원인 점검</b>가능한 원인을 차례로 좁혀 가요.</li>
+      <li><b>공식 근거 확인</b>플랫폼 공식 안내와 확인한 날짜를 함께 봐요.</li>
+      <li><b>다음 행동 안내</b>이의 제기, 음원 교체, 그대로 두기 중에서 골라요.</li>
+    </ol>
+  </section>
+
+  <section class="block wrap" aria-labelledby="platform-title">
+    <h2 id="platform-title">네 가지를 점검할 수 있어요</h2>
+    <p class="lead">플랫폼마다 규칙이 달라서, 질문과 안내도 따로 준비했어요.</p>
+    <ul class="rows">
+      <li><a href="check.html"><b>유튜브</b><span>저작권, 커뮤니티 가이드, 채널 상태, 연령·지역 제한, 공개 설정</span><span class="soon">점검할 수 있어요</span></a></li>
+      <li><a href="check.html"><b>인스타그램</b><span>콘텐츠 삭제, 계정 상태, 음악 사용 제한</span><span class="soon">점검할 수 있어요</span></a></li>
+      <li><a href="check.html"><b>틱톡</b><span>콘텐츠 삭제, 커뮤니티 가이드, 음원 이용 제한</span><span class="soon">점검할 수 있어요</span></a></li>
+      <li><a href="check.html"><b>음원</b><span>게재 중단, 권리 문제, 발매 지연, 비정상 재생</span><span class="soon">점검할 수 있어요</span></a></li>
+    </ul>
+  </section>
+
+  <section class="block wrap" aria-labelledby="guide-title">
+    <h2 id="guide-title">점검한 뒤에 읽어 보세요</h2>
+    <ul class="rows">
+      <li><a href="solve.html"><b>플랫폼별 해결 가이드</b><span>이의 제기 방법, 음원 교체 방법, 다시 올리기 전 확인할 것</span></a></li>
+      <li><a href="copyright.html"><b>저작권 이해하기</b><span>저작권 알림 읽는 법, 이용 허락 확인</span></a></li>
+      <li><a href="check.html#about"><b>서비스 소개</b><span>우리가 약속하는 것과 하지 않는 것</span></a></li>
+    </ul>
+  </section>
+
+  <section class="media-section wrap" id="categories" aria-labelledby="media-title">
+    <div class="media-content">
+      <h2 id="media-title">당신의 <span>창작</span>이 <span>수익</span>이 되는 곳</h2>
+      <p>SNS에서 사용되는 음원과 영상의 저작권 수익을 관리합니다.</p>
+      <div class="media-links">
+        <button class="media-link" type="button" id="openMyVideos" aria-haspopup="dialog">
+          <svg viewBox="0 0 180 130" aria-hidden="true" focusable="false">
+            <rect x="5" y="10" width="170" height="110" rx="21" fill="none" stroke="#E7C362" stroke-width="5"/>
+            <path d="M72 39 72 91 121 65Z" fill="currentColor"/>
+          </svg>
+          <span>내 영상 바로가기 <span aria-hidden="true">→</span></span>
+        </button>
+        <button class="media-link" type="button" id="openMyMusic" aria-haspopup="dialog">
+          <svg viewBox="0 0 180 130" aria-hidden="true" focusable="false">
+            <path d="M65 103V24L139 9V88M65 46L139 31" fill="none" stroke="#E7C362" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+            <ellipse cx="46" cy="108" rx="22" ry="16" fill="currentColor"/>
+            <ellipse cx="120" cy="93" rx="22" ry="16" fill="currentColor"/>
+          </svg>
+          <span>내 음원 바로가기 <span aria-hidden="true">→</span></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="block wrap money" aria-labelledby="money-title">
+    <h2 id="money-title">다시 시작할 때, 크리에이터 수익화</h2>
+    <p class="muted">원인을 확인하고 나서 채널을 다시 키울 때 참고해 주세요.</p>
+    <ul>
+      <li><a href="money.html#youtube">유튜브</a></li>
+      <li><a href="money.html#instagram">인스타그램</a></li>
+      <li><a href="money.html#tiktok">틱톡</a></li>
+      <li><a href="money.html#blog">블로그</a></li>
+      <li><a href="money.html#affiliate">제휴마케팅</a></li>
+      <li><a href="money.html#digital">디지털 상품</a></li>
+    </ul>
+    <figure>
+      <video class="hero-video" id="heroVideo" src="media/money-video_2026-12-16_17-56-00.mp4" poster="images/money-video-poster.jpg" controls playsinline preload="metadata" aria-label="크리에이터 수익화 안내 영상 (자막 포함, 소리 없음)"></video>
+      <figcaption>크리에이터 수익화 안내 영상, 56초</figcaption>
+    </figure>
+  </section>
+</main>
+<footer>Why deleted? 연습용 사이트예요. 점검 결과는 가능성 안내이며, 플랫폼의 공식 안내가 우선해요.</footer>
+<script src="auth.js"></script>
+<script src="myvideos.js"></script>
+<script src="mymusic.js"></script>
+<script>
+// 배너 영상: "동작 줄이기"를 켠 사람에게는 멈춘 화면만 보여 줘요.
+(function(){
+  var v=document.getElementById('bannerVideo'), calm=matchMedia('(prefers-reduced-motion: reduce)');
+  function apply(){ if(calm.matches){v.autoplay=false;v.pause();} else {var p=v.play(); if(p) p.catch(function(){});} }
+  apply();
+  calm.addEventListener('change',apply);
+})();
+</script>
+</body>
+</html>
+<script async src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="5c95baff-f584-4d40-bb0f-559442beae64" data-app-host="app.netlify.com" data-account-tier="free"></script>

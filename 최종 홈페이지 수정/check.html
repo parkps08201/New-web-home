@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>진단 및 서비스 | Why deleted?</title>
+<meta name="description" content="질문에 답하면서 유튜브 영상이 사라진 이유를 차례로 확인해요.">
+<link rel="icon" type="image/svg+xml" href="images/icon.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="images/logo.png" width="720" height="159" alt="Why deleted?"></a>
+    <nav class="menu" aria-label="주 메뉴">
+      <a class="nav-btn" href="news.html">공지사항</a>
+      <a class="nav-btn" href="check.html" aria-current="page">진단 및 서비스</a>
+      <a class="nav-btn" href="solve.html">가이드</a>
+      <a class="nav-btn" id="adminLink" href="admin.html" hidden>관리자</a>
+      <button class="nav-btn" type="button" id="openLogin" aria-haspopup="dialog">로그인</button>
+      <button class="nav-btn signup" id="openSignup" type="button" aria-haspopup="dialog">회원가입</button>
+    </nav>
+  </div>
+</header>
+<main>
+<div class="wrap check-page" id="check-start">
+  <div class="top">
+    <h1>원인 점검</h1>
+    <ol class="steps">
+      <li class="now" aria-current="step"><b>STEP 01</b> 플랫폼 선택</li>
+      <li><b>STEP 02</b> 상황 확인</li>
+      <li><b>STEP 03</b> 결과 확인</li>
+    </ol>
+  </div>
+  <div class="who-col"><img class="who" src="images/guide-side.png" width="440" height="688" alt=""></div>
+  <div id="check"><noscript>점검을 하려면 브라우저의 자바스크립트를 켜 주세요. 먼저 <a href="solve.html">해결 가이드</a>를 읽어 볼 수도 있어요.</noscript></div>
+  <p class="privacy">고른 답은 저장하거나 보내지 않아요.</p>
+</div>
+
+<section class="wrap page about-part" id="about" aria-labelledby="about-title">
+  <div class="about-top">
+    <div>
+      <h2 class="about-title" id="about-title">사라진 데는 이유가 있습니다.<br>함께 확인해 봐요.</h2>
+      <p class="lead muted">Why deleted?는 사라지거나 재생이 제한된 영상과 음원의 원인을 확인하고, 다음 행동을 정할 수 있도록 돕는 서비스예요.</p>
+    </div>
+    <img src="images/logo-character.png" width="900" height="663" alt="탐정 캐릭터가 있는 Why deleted? 로고">
+  </div>
+
+  <h2>약속해요</h2>
+  <dl class="promise">
+    <dt>원인부터</dt><dd>상황을 먼저 듣고, 확인할 수 있는 원인부터 차례로 좁혀 가요.</dd>
+    <dt>근거와 함께</dt><dd>플랫폼의 공식 정책과 안내를 바탕으로 설명하고, 확인한 날짜를 함께 적어요.</dd>
+    <dt>다음 행동까지</dt><dd>점검 결과마다 지금 할 수 있는 행동을 알려 드려요.</dd>
+  </dl>
+
+  <h2>하지 않는 것</h2>
+  <ul>
+    <li>확인하지 않은 원인을 사실처럼 단정하지 않아요.</li>
+    <li>콘텐츠 복구나 이의 제기 성공을 보장하지 않아요.</li>
+    <li>법률적인 판단을 대신하지 않아요. 분쟁이 있다면 전문가 상담을 안내해요.</li>
+    <li>출처가 분명하지 않은 정보를 해결책으로 안내하지 않아요.</li>
+  </ul>
+
+  <h2 id="contact">문의하기</h2>
+  <p>문의를 받을 곳을 준비하고 있어요. <span class="tbd">결정 필요</span></p>
+  <p class="muted">그동안은 원인 점검으로 먼저 확인해 보세요.</p>
+  <p><a class="btn" href="#check-start">이유 확인하기</a></p>
+</section>
+</main>
+<footer>Why deleted? 연습용 사이트예요. 점검 결과는 가능성 안내이며, 플랫폼의 공식 안내가 우선해요.</footer>
+<script src="auth.js"></script>
+<script src="check.js"></script>
+</body>
+</html>

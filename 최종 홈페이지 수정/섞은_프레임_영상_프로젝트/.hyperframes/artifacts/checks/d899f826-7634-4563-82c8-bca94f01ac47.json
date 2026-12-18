@@ -1,0 +1,777 @@
+{
+  "ok": false,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": false,
+    "errorCount": 1,
+    "warningCount": 11,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "gsap_fullscreen_overlay_starts_visible",
+        "severity": "error",
+        "message": "Full-frame overlay \"#glow\" starts visible before its first GSAP opacity tween at 0.00s. It will cover earlier render frames, often as a blank/white video.",
+        "selector": "#glow",
+        "dataAttributes": {},
+        "sourceFile": "/Users/bagjingi/Desktop/최종 홈페이지 수정/섞은_프레임_영상_프로젝트/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `opacity: 0` to \"#glow\" in CSS/inline styles, or add an immediate `gsap.set(\"#glow\", { opacity: 0 })` (outside the timeline) before the reveal tween."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 10 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/bagjingi/Desktop/최종 홈페이지 수정/섞은_프레임_영상_프로젝트/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into separate .html files under compositions/ and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"scene1\"> is a timeline element that contains nested <div id=\"wrap1\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#scene1",
+        "dataAttributes": {},
+        "sourceFile": "/Users/bagjingi/Desktop/최종 홈페이지 수정/섞은_프레임_영상_프로젝트/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"scene1\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"scene2\"> is a timeline element that contains nested <div id=\"wrap2\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#scene2",
+        "dataAttributes": {},
+        "sourceFile": "/Users/bagjingi/Desktop/최종 홈페이지 수정/섞은_프레임_영상_프로젝트/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"scene2\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"scene3\"> is a timeline element that contains nested <div id=\"wrap3\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#scene3",
+        "dataAttributes": {},
+        "sourceFile": "/Users/bagjingi/Desktop/최종 홈페이지 수정/섞은_프레임_영상_프로젝트/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"scene3\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"scene4\"> is a timeline element that contains nested <div id=\"wrap4\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#scene4",
+        "dataAttributes": {},
+        "sourceFile": "/Users/bagjingi/Desktop/최종 홈페이지 수정/섞은_프레임_영상_프로젝트/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"scene4\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"scene5\"> is a timeline element that contains nested <div id=\"wrap5\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#scene5",
+        "dataAttributes": {},
+        "sourceFile": "/Users/bagjingi/Desktop/최종 홈페이지 수정/섞은_프레임_영상_프로젝트/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"scene5\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"scene6\"> is a timeline element that contains nested <div id=\"wrap6\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#scene6",
+        "dataAttributes": {},
+        "sourceFile": "/Users/bagjingi/Desktop/최종 홈페이지 수정/섞은_프레임_영상_프로젝트/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"scene6\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"scene7\"> is a timeline element that contains nested <div id=\"wrap7\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#scene7",
+        "dataAttributes": {},
+        "sourceFile": "/Users/bagjingi/Desktop/최종 홈페이지 수정/섞은_프레임_영상_프로젝트/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"scene7\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"scene8\"> is a timeline element that contains nested <div id=\"wrap8\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#scene8",
+        "dataAttributes": {},
+        "sourceFile": "/Users/bagjingi/Desktop/최종 홈페이지 수정/섞은_프레임_영상_프로젝트/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"scene8\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"scene9\"> is a timeline element that contains nested <div id=\"wrap9\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#scene9",
+        "dataAttributes": {},
+        "sourceFile": "/Users/bagjingi/Desktop/최종 홈페이지 수정/섞은_프레임_영상_프로젝트/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"scene9\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"intro\"> is a timeline element that contains nested <div id=\"glow\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#intro",
+        "dataAttributes": {},
+        "sourceFile": "/Users/bagjingi/Desktop/최종 홈페이지 수정/섞은_프레임_영상_프로젝트/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"intro\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 9,
+    "findings": [
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 11.75,
+        "selector": "#cam2",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -814.76,
+          "top": -28.29,
+          "right": 2734.74,
+          "bottom": 1968.31,
+          "width": 3549.5,
+          "height": 1996.6
+        },
+        "containerSelector": "#wrap2",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "left": 814.76,
+          "right": 814.74,
+          "top": 28.29,
+          "bottom": 888.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -814.76,
+          "y": -28.29,
+          "width": 3549.5,
+          "height": 1996.6
+        },
+        "firstSeen": 11.75,
+        "lastSeen": 11.75,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          11.75
+        ]
+      },
+      {
+        "code": "escaped_container",
+        "severity": "info",
+        "time": 11.75,
+        "selector": "#cam2",
+        "message": "Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).",
+        "rect": {
+          "left": -814.76,
+          "top": -28.29,
+          "right": 2734.74,
+          "bottom": 1968.31,
+          "width": 3549.5,
+          "height": 1996.6
+        },
+        "containerSelector": "#wrap2",
+        "text": "",
+        "fixHint": "Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -814.76,
+          "y": -28.29,
+          "width": 3549.5,
+          "height": 1996.6
+        },
+        "firstSeen": 11.75,
+        "lastSeen": 11.75,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          11.75
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 19.583,
+        "selector": "#cam3",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -470.09,
+          "top": -16.32,
+          "right": 2390.13,
+          "bottom": 1592.55,
+          "width": 2860.22,
+          "height": 1608.88
+        },
+        "containerSelector": "#wrap3",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "left": 470.09,
+          "right": 470.13,
+          "top": 16.32,
+          "bottom": 512.55
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -470.09,
+          "y": -16.32,
+          "width": 2860.22,
+          "height": 1608.88
+        },
+        "firstSeen": 19.583,
+        "lastSeen": 19.583,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          19.583
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 35.25,
+        "selector": "#cam5",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -864,
+          "top": -30,
+          "right": 2784,
+          "bottom": 2022,
+          "width": 3648,
+          "height": 2052
+        },
+        "containerSelector": "#wrap5",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "left": 864,
+          "right": 864,
+          "top": 30,
+          "bottom": 942
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -864,
+          "y": -30,
+          "width": 3648,
+          "height": 2052
+        },
+        "firstSeen": 35.25,
+        "lastSeen": 35.25,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          35.25
+        ]
+      },
+      {
+        "code": "escaped_container",
+        "severity": "info",
+        "time": 35.25,
+        "selector": "#cam5",
+        "message": "Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).",
+        "rect": {
+          "left": -864,
+          "top": -30,
+          "right": 2784,
+          "bottom": 2022,
+          "width": 3648,
+          "height": 2052
+        },
+        "containerSelector": "#wrap5",
+        "text": "",
+        "fixHint": "Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -864,
+          "y": -30,
+          "width": 3648,
+          "height": 2052
+        },
+        "firstSeen": 35.25,
+        "lastSeen": 35.25,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          35.25
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 50.917,
+        "selector": "#cam7",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -864,
+          "top": -163.63,
+          "right": 2784,
+          "bottom": 1888.37,
+          "width": 3648,
+          "height": 2052
+        },
+        "containerSelector": "#wrap7",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "left": 864,
+          "right": 864,
+          "top": 163.63,
+          "bottom": 808.37
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -864,
+          "y": -163.63,
+          "width": 3648,
+          "height": 2052
+        },
+        "firstSeen": 50.917,
+        "lastSeen": 50.917,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          50.917
+        ]
+      },
+      {
+        "code": "escaped_container",
+        "severity": "info",
+        "time": 50.917,
+        "selector": "#cam7",
+        "message": "Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).",
+        "rect": {
+          "left": -864,
+          "top": -163.63,
+          "right": 2784,
+          "bottom": 1888.37,
+          "width": 3648,
+          "height": 2052
+        },
+        "containerSelector": "#wrap7",
+        "text": "",
+        "fixHint": "Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -864,
+          "y": -163.63,
+          "width": 3648,
+          "height": 2052
+        },
+        "firstSeen": 50.917,
+        "lastSeen": 50.917,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          50.917
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 66.583,
+        "selector": "#cam9",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -864,
+          "top": -932,
+          "right": 2784,
+          "bottom": 1120,
+          "width": 3648,
+          "height": 2052
+        },
+        "containerSelector": "#wrap9",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "left": 864,
+          "right": 864,
+          "top": 932,
+          "bottom": 40
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -864,
+          "y": -932,
+          "width": 3648,
+          "height": 2052
+        },
+        "firstSeen": 66.583,
+        "lastSeen": 66.583,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          66.583
+        ]
+      },
+      {
+        "code": "escaped_container",
+        "severity": "info",
+        "time": 66.583,
+        "selector": "#cam9",
+        "message": "Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).",
+        "rect": {
+          "left": -864,
+          "top": -932,
+          "right": 2784,
+          "bottom": 1120,
+          "width": 3648,
+          "height": 2052
+        },
+        "containerSelector": "#wrap9",
+        "text": "",
+        "fixHint": "Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -864,
+          "y": -932,
+          "width": 3648,
+          "height": 2052
+        },
+        "firstSeen": 66.583,
+        "lastSeen": 66.583,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          66.583
+        ]
+      }
+    ],
+    "duration": 70.5,
+    "samples": [
+      3.917,
+      11.75,
+      19.583,
+      27.417,
+      35.25,
+      43.083,
+      50.917,
+      58.75,
+      66.583,
+      70.467
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 9,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      3.917,
+      19.583,
+      35.25,
+      50.917,
+      66.583
+    ],
+    "checked": 0,
+    "passed": 0
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 4,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "film_silent",
+        "severity": "warning",
+        "message": "This 71 s film has no sound source (no <audio>, no <video> with sound): add a music bed and sounds on the visible actions unless the person asked for silence; see references/sound.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 4.75 s (26.50–31.25 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 26.5,
+        "seconds": 4.75,
+        "floorSeconds": 3,
+        "until": 31.25
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 4.88 s (40.63–45.50 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 40.625,
+        "seconds": 4.875,
+        "floorSeconds": 3,
+        "until": 45.5
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 4.63 s (55.38–60.00 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 55.375,
+        "seconds": 4.625,
+        "floorSeconds": 3,
+        "until": 60
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 564
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}
